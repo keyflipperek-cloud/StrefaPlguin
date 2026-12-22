@@ -1,0 +1,13 @@
+name: Strefa
+version: 1.0.2
+main: pl.deathmc.strefa.StrefaPlugin
+api-version: '1.21'
+author: DeathMC
+commands:
+  strefa:
+    description: Zarzadzanie strefami efektow
+    usage: /strefa
+    permission: strefa.admin
+permissions:
+  strefa.admin:
+    default: op
